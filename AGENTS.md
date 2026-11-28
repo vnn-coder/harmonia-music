@@ -31,12 +31,18 @@ A identidade visual é preta e dourada. Preserve os padrões de design existente
 
 ## Etapa atual
 
-Estamos desenvolvendo o checkout, com pagamentos demonstrativos via PIX, Cartão e Boleto.
+O catálogo, o carrinho, os ajustes de acessibilidade testados, o checkout com PIX, cartão e boleto simulados e a confirmação do pedido foram validados durante o desenvolvimento.
 
-Já implementamos seleção dinâmica de pagamento, manipulação do DOM, validação de cartão e destaque visual dos botões selecionados.
-
-Estamos iniciando a estilização dos detalhes de pagamento.
+Estamos iniciando a revisão geral da versão demonstrativa para o portfólio. O próximo teste é a Home em 320 px e no desktop. A preparação do repositório, a publicação e a apresentação no portfólio e no 99Freelas estão pendentes. Consulte a entrada mais recente do `PROGRESSO.md`.
 
 ## Objetivo principal
 
 O aprendizado é mais importante do que a velocidade de desenvolvimento. Quero terminar este projeto sabendo explicar e desenvolver cada funcionalidade por conta própria.
+
+## Registro de progresso
+
+- Sempre que o usuário disser que vai sair, almoçar, jantar, dormir, fazer uma pausa, continuar depois ou encerrar a sessão de desenvolvimento, revise o trabalho da sessão e atualize o `PROGRESSO.md` antes de responder. O usuário autorizou essa atualização de acompanhamento.
+- Acrescente uma entrada ao final do arquivo e preserve o histórico. Registre data e hora no fuso `America/Sao_Paulo`, porcentagem geral, etapas concluídas e em andamento, checklist de pendências, testes, problemas, ponto exato em que paramos e próximo passo.
+- Recalcule a porcentagem dividindo as etapas principais validadas pelo total de etapas principais, com pesos iguais, conforme os oito marcos do `PROGRESSO.md`. Só marque uma etapa ou tarefa como concluída após confirmação do usuário ou validação realizada. Quando relevante, indique a versão ou o ambiente testado.
+- Informe divergências entre o registro, os testes ou as versões do projeto antes de alterar o progresso. Registre no histórico qualquer mudança do critério de contagem.
+- Ao encerrar a sessão, informe onde paramos e o próximo passo. Solicite autorização explícita para realizar o commit e o push ao GitHub `vnn-coder/harmonia-pianos`, que servirá de fonte para o painel no ChatGPT. Aguarde a autorização antes de executar essas ações.
