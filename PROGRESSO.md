@@ -199,3 +199,33 @@ Paramos no ajuste dos links de Fale Conosco. Primeiro, testar o seminegrito e o 
 ### Onde paramos e próximo passo
 
 Paramos após o teste do destaque da página atual e do foco arredondado no cabeçalho de Sobre. Na retomada, abra `contato.html` em 320 px e confira o menu e o rodapé antes de testar o formulário.
+
+## 29/11/2026 às 15:38 (horário de Brasília) — Pausa no ajuste de Fale Conosco
+
+**Conclusão geral: 62,5% (5 de 8 etapas principais validadas, com pesos iguais).**
+
+**Etapas concluídas:** catálogo, carrinho, acessibilidade dos controles revisados, checkout e pagamentos simulados, confirmação do pedido.
+
+**Em andamento:** revisão geral do site, com foco no cabeçalho mobile de Fale Conosco.
+
+### Testes realizados
+
+- A primeira captura em 320 px mostrou os links em duas linhas e um contorno claro sobre o cabeçalho dourado.
+- A captura final em 418 px confirmou os quatro links lado a lado abaixo da marca, e o usuário aprovou o visual. A disposição final e a cor do foco com Tab em 320 px ainda precisam ser verificadas na cópia local.
+
+### Problemas encontrados
+
+- O menu em duas linhas e a cor clara do foco motivaram o ajuste. Foi orientado usar Flexbox para organizar os links em fila e um contorno escuro para dar contraste ao foco.
+- As mudanças no site foram feitas pelo usuário no VS Code. A captura final confirma a disposição em 418 px, sem evidência do foco ativo, do rodapé ou do formulário em 320 px.
+
+### Checklist de tarefas pendentes
+
+- [ ] Validar o menu de Fale Conosco em 320 px, incluindo disposição dos links e contorno escuro ao usar Tab.
+- [ ] Conferir o rodapé em 320 px e testar o formulário demonstrativo.
+- [ ] Fechar a revisão geral com um teste completo de compra.
+- [ ] Preparar o repositório e a documentação para publicação.
+- [ ] Validar o site publicado e preparar a apresentação no portfólio.
+
+### Onde paramos e próximo passo
+
+Paramos com o layout do cabeçalho de Fale Conosco aprovado em 418 px. Na retomada, abra `contato.html` em 320 px, percorra o menu com Tab e confira se e-mail e WhatsApp cabem no rodapé sem rolagem horizontal. Depois, teste o formulário.
