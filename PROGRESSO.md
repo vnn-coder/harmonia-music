@@ -1,5 +1,12 @@
 # Progresso do Harmonia Music
 
+## Acompanhamento de referências visuais
+
+- [x] Configurar o [registro de referências e evolução visual](docs/REFERENCIAS.md).
+- [x] Revisão geral da Home — aplicar os estilos da abertura e validar o layout e o link do catálogo. [Piano de Cauda na abertura da Home](docs/REFERENCIAS.md#piano-de-cauda-na-abertura-da-home)
+
+Quando houver uma proposta aprovada, inclua no checklist da etapa correspondente apenas a próxima ação verificável e o link para a entrada da referência. Atualize proposta, decisões, status e evidências no registro de referências. As ideias em análise ficam fora do cálculo dos oito marcos do projeto.
+
 ## 28/11/2026 às 20:38 (horário de Brasília) — Registro inicial
 
 **Progresso estimado para o portfólio: 60% (6 de 10 marcos validados, com pesos iguais).** A contagem inclui os seis marcos concluídos, um em andamento e três pendentes listados abaixo.
@@ -102,3 +109,93 @@ Revisar a Home em 320 px e no desktop, começando pela navegação e pela legibi
 ### Onde paramos e próximo passo
 
 Paramos após validar a remoção pelo teclado e o retorno do foco a Fechar no carrinho vazio. O próximo passo é revisar a navegação e a legibilidade da Home em 320 px e no desktop. Registre o teste antes de passar à próxima página.
+
+## 28/11/2026 às 22:31 (horário de Brasília) — Revisão de Fale Conosco
+
+**Conclusão geral: 62,5% (5 de 8 etapas principais validadas).**
+
+### Etapas concluídas
+
+- [x] Catálogo.
+- [x] Carrinho.
+- [x] Acessibilidade dos controles testados.
+- [x] Checkout e pagamentos simulados.
+- [x] Confirmação do pedido.
+
+### Etapas em andamento
+
+- [ ] Revisão geral do site. A introdução da página Fale Conosco já está legível em 320 px. O espaçamento acima do formulário e o rodapé com os dados de contato de ponta a ponta foram conferidos na captura do desktop.
+
+### Checklist de tarefas pendentes
+
+- [ ] Aplicar e testar o destaque dos links do cabeçalho de Fale Conosco com mouse e teclado, no desktop e em 320 px.
+- [ ] Conferir o rodapé em 320 px e testar a validação e o aviso demonstrativo do formulário.
+- [ ] Concluir a revisão da Home, de Sobre e dos links de navegação. Repetir o fluxo completo de compra na versão candidata à publicação.
+- [ ] Preparar o repositório e o README. Comparar a cópia de trabalho com a versão testada e com a `main` do GitHub.
+- [ ] Validar a versão publicada, preparar a apresentação para o portfólio e confirmar a leitura do registro pelo painel no ChatGPT.
+
+### Testes realizados
+
+- Captura em 320 px confirmou a legibilidade do título e do parágrafo de Fale Conosco e a visibilidade dos rótulos do formulário.
+- Captura no desktop confirmou o rodapé de ponta a ponta, com título, e-mail e WhatsApp legíveis.
+
+### Problemas identificados
+
+- O texto claro da introdução perdia contraste sobre o fundo creme. O contraste foi corrigido e conferido em 320 px.
+- A seção de contato ficava limitada à largura do formulário. O rodapé foi movido para fora do conteúdo principal e a largura foi conferida no desktop.
+- O destaque dos links do cabeçalho ainda precisa ser aplicado e testado. A confirmação do rodapé em 320 px também está pendente.
+
+### Onde paramos e próximo passo
+
+Paramos no ajuste dos links de Fale Conosco. Primeiro, testar o seminegrito e o sublinhado ao passar o mouse e ao navegar com Tab. Depois, conferir o rodapé em 320 px e validar o formulário demonstrativo.
+
+## 28/11/2026 às 22:39 (horário de Brasília) — Encerramento da sessão
+
+**Conclusão geral: 62,5% (5 de 8 etapas principais validadas).**
+
+**Etapas concluídas:** catálogo, carrinho, acessibilidade dos controles revisados, checkout e pagamentos simulados, confirmação do pedido.
+
+**Em andamento:** revisão geral do site, na página Fale Conosco.
+
+**Checklist de tarefas pendentes**
+
+- [ ] Conferir o menu e o rodapé em 320 px e testar a validação e o aviso do formulário demonstrativo.
+- [ ] Concluir a revisão das páginas restantes e repetir o fluxo completo de compra.
+- [ ] Preparar o repositório e o README.
+- [ ] Validar a publicação e preparar a apresentação no portfólio.
+
+**Testes e problemas:** as capturas confirmaram a correção do contraste da introdução em 320 px e do rodapé de largura total no desktop. O usuário aprovou o ajuste proposto de transição suave da cor dos links. A verificação do menu com teclado e em 320 px permanece pendente. As alterações do site feitas no VS Code não aparecem na cópia de trabalho da nuvem.
+
+**Onde paramos e próximo passo:** encerramos no ajuste de cor do cabeçalho de Fale Conosco. Na retomada, conferir o menu e o rodapé em 320 px e validar o formulário demonstrativo.
+
+## 29/11/2026 às 14:09 (horário de Brasília) — Pausa para almoço
+
+**Conclusão geral: 62,5% (5 de 8 etapas principais validadas, com pesos iguais).**
+
+**Etapas concluídas:** catálogo, carrinho, acessibilidade dos controles revisados, checkout e pagamentos simulados, confirmação do pedido.
+
+**Em andamento:** revisão geral do site. A abertura da Home foi concluída na cópia local e tem um registro próprio. [Referências e evolução visual](docs/REFERENCIAS.md#piano-de-cauda-na-abertura-da-home)
+
+### Testes realizados
+
+- Na Home, o usuário concluiu o teste do link do cartão Qualidade e Tradição para Sobre. O rótulo foi encurtado para **Sobre a loja**.
+- A captura em 320 px confirmou a navegação de **Explorar instrumentos** para `#instrumentos-destaque`.
+- Na página Sobre, o usuário concluiu o teste do conteúdo e de **Ver catálogo**. As capturas confirmaram o espaçamento lateral em 320 px, a centralização no desktop e o foco visível no link.
+- O cabeçalho de Sobre foi adicionado na cópia local. O usuário confirmou o teste após ajustar ao seu gosto o destaque da página atual com `aria-current="page"` e o arredondamento do foco.
+
+### Problemas encontrados
+
+- Sobre abriu inicialmente com a página em branco. A estrutura e o conteúdo foram adicionados e testados no Live Server.
+- O Live Server deixou de atualizar durante a sessão. O usuário confirmou que voltou a funcionar. A causa específica ficou sem confirmação.
+- Os testes visuais foram feitos na cópia do VS Code do usuário. Os arquivos do site dessa cópia ainda precisam ser comparados com a versão que será publicada.
+
+### Checklist de tarefas pendentes
+
+- [ ] Conferir o menu e o rodapé de **Fale Conosco** em 320 px e validar o comportamento do formulário demonstrativo.
+- [ ] Fechar a revisão geral com um teste completo de compra.
+- [ ] Preparar o repositório e a documentação para publicação.
+- [ ] Validar o site publicado e preparar a apresentação no portfólio.
+
+### Onde paramos e próximo passo
+
+Paramos após o teste do destaque da página atual e do foco arredondado no cabeçalho de Sobre. Na retomada, abra `contato.html` em 320 px e confira o menu e o rodapé antes de testar o formulário.
