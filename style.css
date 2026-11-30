@@ -1398,6 +1398,12 @@ body {
     font-weight: 600;
 }
 
+.marca-loja {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
 .marca-onda {
     display: inline-flex;
     align-items: center;
@@ -1701,7 +1707,21 @@ body {
     outline-offset: 4px;
 }
 
+@media (max-width: 480px) {
+    .nav-search-cart ~ .nav-bar1 {
+        width: 100%;
+    }
 
+    .nav-search-cart ~ .nav-bar1 ul {
+        justify-content: space-between;
+        gap: 6px;
+        padding: 0;
+    }
 
-
-
+    .nav-search-cart ~ .nav-bar1 a {
+        display: inline-block;
+        padding: 6px 3px;
+        font-size: 14px;
+        white-space: nowrap;
+    }
+}

@@ -1,5 +1,3 @@
-console.log("JavaScript funcionando");
-
 let quantidadeCarrinho = 0;
 
 let carrinho =
@@ -21,7 +19,6 @@ const carrinhoTotal = document.querySelector(".carrinho-total");
 
 const botaoFinalizarCompra = document.querySelector(".finalizar-compra");
 
-console.log(botoesComprar);
 
 function salvarCarrinho() {
     localStorage.setItem(
@@ -191,8 +188,6 @@ botoesComprar.forEach(function (botao) {
             quantidade: 1
         };
 
-        console.log(precoProduto);
-
         const produtoExistente = carrinho.find(function (item) {
             return item.nome === produto.nome;
         });
@@ -206,23 +201,19 @@ botoesComprar.forEach(function (botao) {
 
         atualizarCarrinho();
 
-        console.log(carrinho);
-
 
         quantidadeCarrinho = carrinho.reduce(function (total, produto) {
             return total + produto.quantidade;
         }, 0);
 
         contadorCarrinho.textContent = quantidadeCarrinho;
-        console.log(quantidadeCarrinho);
+        (quantidadeCarrinho);
 
-        console.log(nomeProduto);
     });
 });
 
 
 botaoCarrinho.addEventListener("click", function () {
-    console.log(carrinho);
 
     modalCarrinho.style.display = "block";
 
