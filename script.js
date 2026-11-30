@@ -69,12 +69,12 @@ function atualizarCarrinho() {
         <h3>${produto.nome}</h3>
         <p>${produto.preco}</p>
         <div class="controle-quantidade">
-           <button class="diminuir-quantidade">-</button>
+           <button aria-label="Diminuir quantidade" class="diminuir-quantidade">-</button>
            <span>${produto.quantidade}</span>
-           <button class="aumentar-quantidade">+</button>
+           <button aria-label="Aumentar quantidade" class="aumentar-quantidade">+</button>
         </div>
         
-        <buttom class="remover-item">Remover</button>
+        <button class="remover-item">Remover</button>
         
         `;
 
@@ -95,6 +95,14 @@ function atualizarCarrinho() {
 
             salvarCarrinho();
             atualizarCarrinho();
+
+            const itemAtualizado = carrinhoItens.children[index];
+
+            const botaoAumentarAtulizado = itemAtualizado.querySelector(".aumentar-quantidade");
+
+
+            botaoAumentarAtulizado.focus({ preventScroll: true });
+
         });
 
         botaoDiminuir.addEventListener("click", function () {
@@ -116,6 +124,16 @@ function atualizarCarrinho() {
             salvarCarrinho();
             atualizarCarrinho();
 
+            const indiceDoFoco = Math.min(index, carrinho.length -1);
+
+            const itemAtualizado = carrinhoItens.children[indiceDoFoco];
+
+            const proximoFoco = itemAtualizado?.querySelector(".diminuir-quantidade:not(:disabled)") ??
+            botaoFecharCarrinho;
+            
+            
+            proximoFoco.focus({ preventScroll: true });
+
         });
 
 
@@ -131,6 +149,16 @@ function atualizarCarrinho() {
             contadorCarrinho.textContent = quantidadeCarrinho;
 
             atualizarCarrinho();
+
+            const indiceDoFoco = Math.min(index, carrinho.length -1);
+
+            const itemAtualizado = carrinhoItens.children[indiceDoFoco];
+
+            const proximoFoco = itemAtualizado?.querySelector(".remover-item") ??
+            botaoFecharCarrinho;
+            
+            
+            proximoFoco.focus({ preventScroll: true });
 
         });
 
@@ -249,7 +277,7 @@ modalCarrinho.addEventListener("keydown", function (event) {
 
     const botoes = modalCarrinho.querySelectorAll("button:not(:disabled)");
     
-    const primeiroBotao = botoes[0];s
+    const primeiroBotao = botoes[0];
 
     const ulimoBotao = botoes[botoes.length - 1];
 

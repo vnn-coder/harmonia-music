@@ -11,7 +11,7 @@
     --fundo-secundario: #282828;
     --card: #282828;
     --destaque: #F4B942;
-    --texto: #faf7f0;
+    --texto: #f8f3e8;
     --borda: #333333;
 }
 
@@ -180,25 +180,69 @@ body {
     color: var(--destaque);
 }
 
+.abertura-home {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: 24px;
+    width: min(calc(100% - 32px), 1200px);
+    margin: 24px auto 0;
+    padding: clamp(20px, 5vw, 56px);
+    background-color: var(--fundo);
+    color: var(--texto);
+    border-radius: 16px;
+}
+
+.abertura-home-conteudo h2 {
+    font-size: clamp(2rem, 4vw, 3.25rem);
+    line-height: 1.1;
+}
+
+.abertura-home-conteudo p {
+    margin-top: 12px;
+    line-height: 1.5;
+}
+
+.abertura-home-link {
+    display: inline-block;
+    margin-top: 16px;
+    color: var(--destaque);
+}
+
+.abertura-home-link:focus-visible {
+    outline: 2px solid var(--destaque);
+    outline-offset: 4px;
+}
+
+.abertura-home-imagem {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+@media (max-width: 768px) {
+    .abertura-home {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
 
 
 /* ===== CARDS DA PÁGINA INICIAL ===== */
+
 .container {
     width: 100%;
     max-width: 1200px;
     margin: 0 auto;
     padding: 40px 20px;
-
     min-height: 560px;
-
     display: flex;
     justify-content: center;
     align-items: center;
     gap: 30px;
     flex-wrap: wrap;
 }
-
-
 
 
 .card {
@@ -212,8 +256,6 @@ body {
     overflow: hidden;
     transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
 }
-
-
 
 .card-img-container {
     width: 100%;
@@ -257,15 +299,12 @@ body {
 }
 
 
-
-
 .card-footer {
     display: flex;
     flex-direction: column;
     gap: 14px;
     margin-top: auto;
 }
-
 
 
 .card span {
@@ -277,9 +316,8 @@ body {
 }
 
 
-
-
-.card button {
+.card button,
+.card .card-link {
     width: 100%;
     padding: 12px;
     border: none;
@@ -292,13 +330,22 @@ body {
     transition: background-color 0.3s ease, transform 0.2s ease;
 }
 
-.card button:hover {
+.card button:hover,
+.card-link .card-link:hover {
     background-color: #e5dfd3;
     color: #000000;
     transform: translateY(-2px);
 }
 
+.card .card-link {
+    text-align: center;
+    text-decoration: none;
+}
 
+.card .card-link:focus-visible {
+    outline: 2px solid var(--destaque);
+    outline-offset: 4px;
+}
 
 
 .card:hover {
@@ -510,11 +557,7 @@ body {
     left: 0;
     width: 100%;
     height: 100%;
-
-
     background-color: rgb(0, 0, 0, 0.6);
-
-
     z-index: 999;
 }
 
@@ -559,15 +602,17 @@ body {
     width: 100%;
     padding: 10px;
     margin-top: 15px;
-    background-color: #000;
-    color: white;
-    border: none;
-    border-radius: 6px;
+    background-color: #fff;
+    color: var(--fundo);
+    border: 1px solid var(--fundo);
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 14px;
     cursor: pointer;
 }
 
 .fechar-carrinho:hover {
-    background-color: #333;
+    background-color: var(--texto);
 }
 
 
@@ -887,8 +932,6 @@ body {
 
 
 
-
-
 /* ===== PÁGINA DE PAGAMENTO ===== */
 .pagamento-cabecalho {
     padding: 40px 25px 25px;
@@ -1063,21 +1106,15 @@ body {
 
 .btn-finalizar-cartao {
     grid-column: 1 / -1;
-
     background: #000;
     color: #FFFFFF;
-
     border: none;
     border-radius: 7px;
-
     padding: 13px 22px;
-
     font-size: 14px;
     font-weight: 600;
-
     cursor: pointer;
     width: fit-content;
-
     transition: 0.3s ease;
 }
 
@@ -1167,8 +1204,6 @@ body {
 .btn-confirmar-cartao:hover {
     background-color: #333;
 }
-
-
 
 
 
@@ -1279,17 +1314,20 @@ body {
 
 
 /* ===== PÁGINA FALE CONOSCO ===== */
+
 .contato-pagina {
     max-width: 800px;
     margin: 60px auto;
     padding: 0 20px;
 }
 
+
 #form-contato {
     display: flex;
     flex-direction: column;
     gap: 12px;
 }
+
 
 #form-contato input,
 #form-contato textarea {
@@ -1299,6 +1337,7 @@ body {
     border: 1px solid var(--borda);
     border-radius: 8px;
 }
+
 
 #form-contato button {
     padding: 14px;
@@ -1312,10 +1351,12 @@ body {
     transition: background-color 0.3s ease, transform 0.2s ease;
 }
 
+
 #form-contato button:hover {
     background-color: #d9d9d9;
     transform: translateY(-1px);
 }
+
 
 .contato-card {
     background-color: var(--card);
@@ -1323,6 +1364,7 @@ body {
     border-radius: 12px;
     padding: 30px;
 }
+
 
 .contato-info {
     margin-top: 60px;
@@ -1338,28 +1380,80 @@ body {
     text-align: center;
 }
 
+
 .contato-header {
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 20px 40px;
-    background-color: var(--destaque);
+    background-color: #181818;
     color: var(--fundo);
+}
+
+.contato-marca {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--texto);
+    font-weight: 600;
+}
+
+.marca-onda {
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    color: var(--destaque);
+}
+
+.marca-onda > span {
+    width: 3px;
+    height: 8px;
+    border-radius: 3px;
+    background-color: currentColor;
+}
+
+.marca-onda > span:nth-child(2),
+.marca-onda > span:nth-child(4) {
+    height: 25px;
+}
+
+.marca-onda > span:nth-child(3) {
+    height: 18px;
 }
 
 .contato-header nav a {
     font-weight: 550;
-    color: var(--fundo);
+    color: var(--texto);
     text-decoration: none;
     font-size: 16px;
     margin-left: 25px;
     transition: color 0.2s ease;
 }
 
+
 .contato-header nav a:hover,
 .contato-header nav a:focus-visible {
-    color: #514323;
+    color: var(--destaque);
+    outline: 2px solid var(--texto);
+    border-radius: 3px;
 }
+
+.contato-header nav a[aria-current="page"] {
+    position: relative;
+}
+
+.contato-header nav a[aria-current="page"]::before {
+    content: "";
+    position: absolute;
+    bottom: -9px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 26px;
+    height: 3px;
+    border-radius: 2px;
+    background-color: var(--destaque);
+}
+
 
 .pagina-contato {
     min-height: 100vh;
@@ -1371,6 +1465,7 @@ body {
 .pagina-contato .contato-pagina {
     flex: 1;
 }
+
 
 .pagina-contato .contato-info {
     background-color: var(--fundo-secundario);
@@ -1386,6 +1481,61 @@ body {
 .contato-introducao {
     color: var(--fundo);
     margin-bottom: 16px;
+}
+
+#contato-feedback:not(:empty) {
+    margin-top: 12px;
+    font-weight: 600;
+    color: var(--destaque);
+}
+
+@media (max-width: 480px) {
+    .contato-header {
+        flex-direction: column;
+        gap: 12px;
+        padding: 16px;
+        text-align: center;
+    }
+
+    .contato-header nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 6px;
+        width: 100%;
+    }
+
+    .contato-header nav a {
+        margin-left: 0;
+        padding: 10px 4px;
+        font-size: 14px;
+        white-space: nowrap;
+    }
+
+    .contato-header nav a[aria-current="page"] {
+        text-align: center;
+    }
+
+    .contato-header nav a[aria-current="page"]::before {
+       bottom: 3px;
+    }
+
+    .pagina-contato .contato-info {
+        padding-inline: 16px;
+    }
+
+    .contato-card h2 {
+        margin-bottom: 12px;
+    }
+
+    .contato-info {
+        font-size: 14px;
+    }
+
+    .contato-info h2 {
+        margin-bottom: 4px;
+    }
+    
 }
 
 /* ==== INSTRUMENTOS EM DESTAQUE ==== */
@@ -1494,4 +1644,64 @@ body {
     }
     
 }
+
+/*  PÁGINA SOBRE  */
+
+.sobre-pagina {
+    width: min(calc(100% - 32px), 720px);
+    margin: 32px auto;
+    padding: clamp(20px, 5vw, 48px);
+    background-color: var(--fundo-secundario);
+    color: var(--texto);
+    border-radius: 16px;
+}
+
+.sobre-pagina h1 {
+    font-size: clamp(1.75rem, 4vw, 2.5rem);
+    line-height: 1.15;
+}
+
+.sobre-pagina p {
+    margin-top: 16px;
+    line-height: 1.6;
+}
+
+.sobre-pagina > a {
+    display: inline-block;
+    margin-top: 24px;
+    padding: 10px 16px;
+    background-color: var(--destaque);
+    color: var(--fundo);
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.sobre-pagina > a:focus-visible {
+    outline: 2px solid var(--destaque);
+    outline-offset: 4px;
+}
+
+.sobre-marca {
+    color: var(--texto);
+    font-size: 26px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.sobre-cabecalho a[aria-current="page"] {
+    color: var(--destaque);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.sobre-cabecalho a:focus-visible {
+    border-radius: 2px;
+    outline: 2px solid var(--destaque);
+    outline-offset: 4px;
+}
+
+
+
+
 
