@@ -229,3 +229,31 @@ Paramos após o teste do destaque da página atual e do foco arredondado no cabe
 ### Onde paramos e próximo passo
 
 Paramos com o layout do cabeçalho de Fale Conosco aprovado em 418 px. Na retomada, abra `contato.html` em 320 px, percorra o menu com Tab e confira se e-mail e WhatsApp cabem no rodapé sem rolagem horizontal. Depois, teste o formulário.
+
+## 29/11/2026 às 20:21 (horário de Brasília) — Pausa de 40 minutos
+
+**Conclusão geral de 62,5%** (5 de 8 etapas principais validadas). Etapas concluídas: catálogo, carrinho, acessibilidade dos controles já revisados, checkout e pagamentos simulados, confirmação do pedido. A revisão geral está em andamento na página Fale Conosco.
+
+A captura do Live Server no desktop mostra o cabeçalho grafite com a onda sonora dourada ao lado de Harmonia Music. O HTML exibido marca Fale Conosco com `aria-current="page"`. A captura do código também mostrou o destino `produto.html` no link Produtos, enquanto o arquivo do catálogo se chama `produtos.html`.
+
+**Na retomada**
+
+- [ ] Comparar o peso atual do nome com `font-weight: 600` em `.contato-marca`. A sugestão ainda precisa de avaliação visual.
+- [ ] Confirmar que Produtos abre `produtos.html`.
+- [ ] Testar o novo cabeçalho em 320 px. Conferir os quatro links na mesma linha, o traço dourado da página atual e o contorno creme ao navegar com Tab.
+- [ ] Conferir o rodapé em 320 px e testar a validação e o aviso do formulário demonstrativo.
+
+## 29/11/2026 às 21:48 (horário de Brasília) — Encerramento da sessão
+
+**Conclusão geral de 62,5% (5 de 8 marcos).** As etapas concluídas abrangem catálogo, carrinho, acessibilidade dos controles revisados, checkout e pagamentos simulados e confirmação do pedido. A revisão geral do site segue em andamento.
+
+### Verificações no Live Server do usuário
+
+- [x] Em 320 px, os quatro links cabem na mesma linha. As capturas mostram o contorno creme do foco em Produtos e o traço dourado centralizado sob Fale Conosco após o ajuste. O traço também foi conferido no desktop.
+- [x] O rodapé ocupa toda a largura. Em 320 px, o título cabe em uma linha, o endereço de e-mail aparece ao lado do rótulo e o WhatsApp fica legível na linha seguinte.
+- [x] O formulário vazio direciona o foco para Nome e apresenta o aviso de campo obrigatório. Após o preenchimento válido, a mensagem esclarece que o formulário é demonstrativo. No desktop e em 320 px, o aviso dourado aparece inteiro e separado do botão.
+
+### Retomada
+
+- [ ] Abrir Fale Conosco e clicar em Produtos para confirmar que o catálogo abre em `produtos.html`. O HTML mostrado anteriormente apontava para `produto.html`.
+- [ ] Prosseguir com a revisão geral e repetir o fluxo completo de compra antes de preparar a publicação.
