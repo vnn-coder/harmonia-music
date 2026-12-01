@@ -1725,3 +1725,74 @@ body {
         white-space: nowrap;
     }
 }
+
+/* HOME — IMAGEM DE FUNDO DA GUITARRA */
+
+.home {
+    isolation: isolate;
+}
+
+.home::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background: url("img/guitarra\ fundo.jpg") center 60% / cover no-repeat;
+}
+
+.home .card,
+.home .produto-destaque {
+    background-color: rgb( 40 40 40 / 93%);
+}
+
+.home .abertura-home {
+    background-color: rgb(18 18 18 / 92%);
+}
+
+.home .footer {
+    background-color: rgb( 40 40 40 / 90%);
+}
+
+.home .instrumentos-destaque > h2 {
+    color: var(--texto);
+    text-shadow: 0 1px 3px rgb( 0 0 0 / 75%);
+}
+
+.home .abertura-home h2,
+.home .card h2,
+.home .produto-destaque :is(h2,h3) {
+    text-shadow: 0 1px 2px rgb( 0 0 0 / 50%);
+}
+
+/* HOME — PIANO DE CAUDA */
+
+.home .abertura-home-link {
+    display: inline-block;
+    padding: 10px 18px;
+    border-radius: 8px;
+    background-color: rgb( 244 185 66/ 83%);
+    color: var(--fundo);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.home .abertura-home-link:focus-visible {
+    outline: 2px solid var(--texto);
+    outline-offset: 3px;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .home .abertura-home,
+    .home .abertura-home-link {
+        transition: transform 180ms ease-out;
+    }
+
+    .home .abertura-home:hover {
+        transform: translateY(-2px);
+    }
+
+    .home .abertura-home-link:hover {
+        transform: translateY(-1px);
+    }
+}
