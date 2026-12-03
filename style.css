@@ -1796,3 +1796,20 @@ body {
         transform: translateY(-1px);
     }
 }
+
+/* Produtos - Imagem de fundo */
+
+.pagina-produtos {
+    isolation: isolate;
+    background-color: var(--texto);
+}
+
+.pagina-produtos::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background: url("img/fundoprodutos.webp") center / cover no-repeat;
+    opacity: 0.3;
+}
