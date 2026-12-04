@@ -257,3 +257,45 @@ A captura do Live Server no desktop mostra o cabeçalho grafite com a onda sonor
 
 - [ ] Abrir Fale Conosco e clicar em Produtos para confirmar que o catálogo abre em `produtos.html`. O HTML mostrado anteriormente apontava para `produto.html`.
 - [ ] Prosseguir com a revisão geral e repetir o fluxo completo de compra antes de preparar a publicação.
+
+## 03/12/2026 às 12:48 (horário de Brasília) — Fundo da página Produtos
+
+**Progresso geral de 62,5% (5 de 8 marcos validados).** Os cinco marcos concluídos são catálogo, carrinho, acessibilidade dos controles revisados, checkout com pagamentos simulados e confirmação do pedido. A revisão visual continua em andamento.
+
+- [x] O usuário conferiu a página Produtos no Live Server. A captura no desktop mostra o fundo anterior com vários baixos atrás dos três cartões de piano.
+- [x] O usuário escolheu a nova foto em preto e branco para esse fundo. A autoria, o link e os parâmetros de exportação estão no [registro da referência](docs/REFERENCIAS.md#baixos-elétricos-no-fundo-da-página-produtos).
+- [ ] **Na retomada** — Exportar a foto aprovada em WebP e substituir a imagem na pasta `img`, mantendo o nome usado pelo CSS.
+- [ ] Conferir o recorte e a leitura de “Nossos Instrumentos” no desktop e em 320 px. Depois da publicação, verificar o carregamento no GitHub Pages.
+
+A imagem de fundo no Live Server já aparecia na última captura. A pausa ocorreu após a escolha da nova foto, antes da confirmação da troca ou de testes com ela.
+
+## 03/12/2026 às 18:11 (horário de Brasília) — Fundo de Produtos validado
+
+- [x] O usuário aplicou a foto de baixos elétricos em `produtos.html`.
+- [x] As capturas do Live Server mostram o título e a introdução legíveis em 320 px e no desktop. No desktop, os baixos aparecem na área livre à direita dos cartões.
+- [x] O usuário abriu a página publicada e confirmou que a foto carregou no GitHub Pages.
+
+A validação conclui o ajuste visual de Produtos dentro da revisão geral. O progresso segue em 5 de 8 marcos (62,5%).
+
+## 03/12/2026 às 22:05 (horário de Brasília) — Fundos de Sobre e Fale Conosco
+
+- [x] **Sobre** — A captura do Live Server mostra a foto horizontal de teclas atrás do cartão. Nos testes, a foto vertical aparecia muito ampliada ou deixava faixas creme nas laterais. O usuário escolheu a foto horizontal e confirmou o ajuste da margem superior para baixar um pouco o cartão.
+- [x] **Fale Conosco** — Após observar uma faixa clara à esquerda no desktop, o usuário escolheu uma foto em preto e branco com o microfone à esquerda do formulário. A prévia no Squoosh mostrou WebP de 1600 × 975 px e 16,9 kB com qualidade 75. O usuário aprovou o ajuste final para subir um pouco a foto.
+- [ ] **Na retomada** — Abrir as duas páginas em 320 px no Live Server e conferir o recorte das fotos, a legibilidade dos títulos e as bordas do fundo. Depois, verificar os dois fundos no GitHub Pages.
+
+A revisão visual segue em andamento. O progresso geral continua em 62,5% (5 de 8 marcos validados).
+
+## 03/12/2026 às 22:09 (horário de Brasília) — Atualização do progresso por aceite
+
+**Progresso de acompanhamento: 75% (6 de 8 marcos contabilizados).** A pedido do responsável pelo projeto, o acompanhamento passa a contar a revisão geral por aceite antecipado. Os oito marcos conservam pesos iguais. Cinco já têm validação concluída (62,5%); o sexto, revisão geral, recebeu aceite com duas verificações em aberto.
+
+- [ ] Conferir os fundos de Sobre e Fale Conosco em 320 px e no GitHub Pages. A consulta ao CSS publicado a partir deste ambiente retornou HTTP 403 e o resultado visual continua pendente.
+- [ ] Concluir uma compra demonstrativa com dois produtos diferentes e conferir quantidades e total até a confirmação.
+
+## 04/12/2026 às 15:49 (horário de Brasília) — Rotina permanente de acompanhamento
+
+**Progresso geral confirmado de 62,5% (5 de 8 marcos).** Catálogo, carrinho, acessibilidade dos controles revisados, checkout e pagamentos simulados e confirmação do pedido têm conclusão registrada. O histórico de 03/12 mantém os 75% por aceite antecipado da revisão geral. Pelo critério solicitado hoje, a revisão segue em andamento até a confirmação das verificações em aberto.
+
+- [x] Rotina de início, pausa e encerramento registrada no `AGENTS.md` da cópia de trabalho na nuvem. A mudança é de documentação. Nesta sessão foram conferidos os registros do projeto, sem novos testes funcionais ou visuais da loja.
+- [ ] Sincronização do painel pendente. A cópia inspecionada menciona o painel no ChatGPT e não contém uma integração verificável. A proposta de leitura direta deste arquivo está no `AGENTS.md`.
+- [ ] **Retomada** — Abrir `sobre.html` e `contato.html` no Live Server em 320 px e conferir o recorte dos fundos e a leitura dos títulos. Depois, verificar os fundos no GitHub Pages e concluir uma compra demonstrativa com dois produtos diferentes até a confirmação.

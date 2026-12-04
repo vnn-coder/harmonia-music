@@ -41,11 +41,28 @@ O aprendizado é mais importante do que a velocidade de desenvolvimento. Quero t
 
 ## Registro de progresso
 
+- **Início de sessão.** Leia este arquivo e a entrada cronológica mais recente de `PROGRESSO.md` antes de sugerir qualquer atividade. Consulte as pendências anteriores ainda abertas e, quando disponível, confira qual entrada o painel exibe. Retome pelo próximo passo registrado, considerando qualquer nova orientação do usuário.
 - Sempre que o usuário disser que vai sair, almoçar, jantar, dormir, fazer uma pausa, continuar depois ou encerrar a sessão de desenvolvimento, revise o trabalho da sessão e atualize o `PROGRESSO.md` antes de responder. O usuário autorizou essa atualização de acompanhamento.
+- A mesma autorização inclui atualizar o painel interativo em cada pausa ou encerramento. Execute a rotina ao receber o aviso, sem aguardar outro pedido. Se houver várias despedidas consecutivas sem atividade nova, confira o registro e retente a sincronização pendente, evitando duplicar a entrada.
 - Acrescente uma entrada ao final do arquivo e preserve o histórico. Registre data e hora no fuso `America/Sao_Paulo`, porcentagem geral, etapas concluídas e em andamento, checklist de pendências, testes, problemas, ponto exato em que paramos e próximo passo.
 - Recalcule a porcentagem dividindo as etapas principais validadas pelo total de etapas principais, com pesos iguais, conforme os oito marcos do `PROGRESSO.md`. Só marque uma etapa ou tarefa como concluída após confirmação do usuário ou validação realizada. Quando relevante, indique a versão ou o ambiente testado.
 - Informe divergências entre o registro, os testes ou as versões do projeto antes de alterar o progresso. Registre no histórico qualquer mudança do critério de contagem.
-- Ao encerrar a sessão, informe onde paramos e o próximo passo. Solicite autorização explícita para realizar o commit e o push ao GitHub `vnn-coder/harmonia-pianos`, que servirá de fonte para o painel no ChatGPT. Aguarde a autorização antes de executar essas ações.
+- Ao encerrar a sessão, informe onde paramos e o próximo passo. Entregue ao usuário os três comandos para executar no terminal do VS Code: `git add -A`, `git commit -m "..."` com uma mensagem que descreva as mudanças da sessão e `git push origin main`. O padrão é reunir todas as modificações em um único commit. Se o usuário pedir um escopo menor, respeite a seleção indicada.
+- Se o assistente for executar o commit e o push ao GitHub `vnn-coder/harmonia-music` pelo usuário, solicite autorização explícita e aguarde a resposta. O painel no ChatGPT deve usar o registro de progresso do projeto como fonte.
+
+### Conteúdo da entrada e evidências
+
+- Registre data e hora reais, percentual e contagem de marcos, etapas concluídas e em andamento, alterações implementadas na sessão, tarefas pendentes e tarefas implementadas que ainda precisam de verificação. Inclua testes executados e confirmados, problemas identificados, soluções confirmadas, observações relevantes, ponto de parada e próxima ação exata.
+- Para cada teste, descreva o resultado observado e a origem da confirmação. Identifique o ambiente: cópia local do usuário (VS Code ou Live Server), cópia de trabalho na nuvem, repositório no GitHub (branch ou commit quando conhecido) ou site publicado (GitHub Pages). Confirme o ambiente publicado separadamente do código na branch.
+- Use apenas fatos observados ou confirmados. Identifique lacunas como “a verificar” e tentativas bloqueadas pelo motivo observado. Uma implementação, previsão ou aprovação de proposta, por si só, não comprova um teste.
+- Calcule o percentual geral como `100 × marcos com conclusão confirmada / 8`. Cada marco vale 12,5 pontos percentuais. Subtarefas entram no checklist do respectivo marco. Preserve aceites antecipados e percentuais antigos no histórico com seu critério original. Se a conclusão ainda depende de verificações, identifique o aceite separadamente da contagem validada.
+
+### Sincronização do painel e resumo
+
+- Use `PROGRESSO.md` como fonte única. Primeiro grave e releia a entrada na cópia de trabalho. Depois atualize o painel com os dados dessa mesma entrada, incluindo data, hora, percentual, pendências e histórico. Confira a entrada exibida antes de informar que o painel está sincronizado.
+- Se o painel estiver indisponível ou ler uma revisão anterior do GitHub, preserve a entrada, registre a sincronização como pendente e indique qual revisão ou ambiente foi possível conferir. Retome a sincronização a partir do mesmo registro quando houver acesso. A autorização permanente de acompanhamento não inclui commit ou push.
+- **Integração proposta enquanto o painel estiver desconectado.** Configurar o painel existente do ChatGPT para ler e apresentar o histórico e a última entrada de `PROGRESSO.md`. Se o painel aceitar o arquivo da cópia de trabalho, usar essa entrada ainda na sessão. Se só puder ler o GitHub, exibir a revisão consultada e atualizar após publicação autorizada. Manter essa integração fora das páginas, scripts e fluxo de compra da loja.
+- Ao responder à despedida, resuma o percentual geral, o que foi concluído, as pendências (incluindo verificações), onde paramos e a ação exata da retomada. Informe o estado da sincronização e respeite o formato de encerramento solicitado pelo usuário.
 
 ## Referências e evolução visual
 

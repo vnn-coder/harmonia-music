@@ -60,3 +60,11 @@ Use um título que identifique a fonte e o componente. Se uma fonte inspirar mai
 - **Decisão** — Proposta aprovada em 29/11/2026. O escopo envolve a abertura da Home em `index.html` e os estilos correspondentes em `style.css`.
 - **Status** — Implementada na cópia local do usuário, com teste concluído por confirmação no chat.
 - **Resultado** — Alterações em `index.html` e `style.css` feitas pelo usuário no VS Code. A primeira captura mostrou a foto e o foco no link. O usuário confirmou a correção da hierarquia HTML e depois a conclusão do teste. O roteiro verificava legibilidade, layout responsivo e ativação do link `produtos.html` pelo teclado no Live Server. A confirmação se refere à cópia local.
+
+## Baixos elétricos no fundo da página Produtos
+
+Em 03/12/2026, o usuário aprovou a foto horizontal de Stephen Niemeier com vários baixos elétricos pendurados lado a lado. O baixo é um dos instrumentos da seção de destaques. Os contornos dos instrumentos dão textura às áreas livres do catálogo e os tons de cinza combinam com o creme, o preto e o dourado da loja. [Foto no Pexels](https://www.pexels.com/photo/8-electric-guitars-hanged-on-brown-steel-bar-65718/)
+
+- **Classificação** — Referência visual aprovada, de prioridade média e complexidade baixa. A foto pode ocupar o mesmo fundo já usado em `produtos.html`.
+- **Adaptação** — Exportar em WebP com 1600 px de largura, proporção original e qualidade 75 como ponto de partida. Substituir o arquivo de fundo preservando o nome usado no CSS e a opacidade já ajustada.
+- **Status** — Implementada. As capturas do Live Server em 320 px e no desktop mostram os baixos reconhecíveis e a introdução legível. O usuário confirmou o carregamento da foto no GitHub Pages em 03/12/2026.
