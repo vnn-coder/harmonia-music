@@ -1465,6 +1465,12 @@ body {
     min-height: 100vh;
     display: flex;
     flex-direction: column;
+    background-color: #f8f3e8;
+    background-image: linear-gradient(rgb(248 243 233 / 70%)),
+    url("img/fundocontato.webp");
+    background-size: cover, cover;
+    background-position: center, center 90%;
+    background-repeat: no-repeat;
 }
 
 
@@ -1725,6 +1731,24 @@ body {
         white-space: nowrap;
     }
 }
+
+/* Página Sobre — Imagem de fundo */
+
+body.pagina-sobre {
+    min-height: 100vh;
+    background-color: #f8f3e9;
+    background-image: linear-gradient(rgb(248 243 233 / 77%), rgb(248 243 233 / 82%)), 
+    url("img/fundosobre.webp");
+    background-position: center 40%;
+    background-size: 100% 100%, cover;
+    background-repeat: no-repeat;
+}
+
+body.pagina-sobre > .sobre-pagina {
+    margin-top: 80px;
+}
+
+
 
 /* HOME — IMAGEM DE FUNDO DA GUITARRA */
 
