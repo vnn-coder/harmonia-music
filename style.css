@@ -1466,7 +1466,7 @@ body {
     display: flex;
     flex-direction: column;
     background-color: #f8f3e8;
-    background-image: linear-gradient(rgba(248 243 233 / 80%)), 
+    background-image: linear-gradient(rgba(248 243 233 / 30%)), 
     url("img/fundocontato.webp");
     background-size: cover, cover;
     background-position: center, center 90%;
