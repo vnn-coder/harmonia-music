@@ -1466,7 +1466,7 @@ body {
     display: flex;
     flex-direction: column;
     background-color: #f8f3e8;
-    background-image: linear-gradient(rgb(248 243 233 / 70%)),
+    background-image: linear-gradient(rgba(248 243 233 / 80%)), 
     url("img/fundocontato.webp");
     background-size: cover, cover;
     background-position: center, center 90%;
@@ -1508,6 +1508,17 @@ body {
         padding: 16px;
         text-align: center;
     }
+
+    .pagina-contato {
+    background-image: linear-gradient(
+    rgba(248, 243, 233, 80%),
+    rgba(248, 243, 233, 80%)
+    ), url("img/fundocontatomobile.webp");
+    background-size: auto, auto 140%;
+    background-position: center, 30% 30%;
+    }
+
+
 
     .contato-header nav {
         display: flex;
