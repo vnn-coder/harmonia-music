@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <title>Acompanhamento do projeto | Harmonia Music</title>
+  <style>
+    :root { color-scheme: dark; --bg:#111; --panel:#202020; --text:#f8f3e8; --muted:#c7c1b6; --gold:#e8b63f; --line:#393939; }
+    * { box-sizing:border-box; }
+    body { margin:0; min-height:100vh; background:radial-gradient(ellipse at top,#29251c 0,var(--bg) 58%); color:var(--text); font:16px/1.6 Arial,Helvetica,sans-serif; }
+    header { padding:28px 20px; border-bottom:1px solid var(--line); background:#111e; }
+    .wrap { width:min(980px,100% - 32px); margin:auto; }
+    .brand { color:var(--gold); font-weight:700; letter-spacing:.04em; }
+    h1 { margin:16px 0 4px; line-height:1.2; }
+    .intro,.muted { color:var(--muted); }
+    main { padding:28px 0 56px; }
+    .grid { display:grid; grid-template-columns:minmax(0,1.25fr) minmax(240px,.75fr); gap:18px; }
+    .card { background:#202020f2; border:1px solid var(--line); border-radius:14px; padding:22px; box-shadow:0 12px 36px #0004; }
+    .card h2 { margin:0 0 14px; font-size:1.15rem; }
+    .metric { font-size:clamp(2.7rem,9vw,4.2rem); font-weight:750; line-height:1; color:var(--gold); }
+    .bar { height:10px; margin:16px 0 8px; overflow:hidden; border-radius:999px; background:#3a3a3a; }
+    .bar span { display:block; width:0; height:100%; border-radius:inherit; background:linear-gradient(90deg,#c99121,#f4cf67); transition:width .35s ease; }
+    .meta { margin:0; color:var(--muted); font-size:.94rem; }
+    .entry-title { margin:0 0 4px; font-size:1.05rem; }
+    .task-list { display:grid; gap:8px; padding:0; margin:16px 0 0; list-style:none; }
+    .task-list li { padding:10px 12px; background:#ffffff08; border-radius:8px; overflow-wrap:anywhere; }
+    .task-list li.done:before { content:'✓'; color:var(--gold); font-weight:700; margin-right:9px; }
+    .task-list li.pending:before { content:'○'; color:var(--muted); margin-right:9px; }
+    .detail { margin-top:16px; padding-top:14px; border-top:1px solid var(--line); }
+    .detail strong { color:var(--gold); }
+    .detail p { margin:6px 0 0; }
+    details { margin-top:18px; }
+    summary { cursor:pointer; color:var(--gold); font-weight:700; }
+    pre { white-space:pre-wrap; overflow-wrap:anywhere; max-height:560px; overflow:auto; padding:16px; background:#151515; border:1px solid var(--line); border-radius:10px; color:var(--muted); font:13px/1.55 ui-monospace,SFMono-Regular,Consolas,monospace; }
+    .actions { display:flex; align-items:center; gap:12px; flex-wrap:wrap; margin-top:18px; }
+    button,.source { border:0; border-radius:8px; padding:10px 14px; color:#171717; background:var(--gold); font:inherit; font-weight:700; text-decoration:none; cursor:pointer; }
+    button:focus-visible,a:focus-visible,summary:focus-visible { outline:3px solid #fff; outline-offset:3px; }
+    .source { background:transparent; border:1px solid var(--line); color:var(--text); }
+    .error { color:#ffd2cc; }
+    footer { padding:18px 0 28px; border-top:1px solid var(--line); color:var(--muted); font-size:.9rem; }
+    @media (max-width:680px) { .grid { grid-template-columns:1fr; } header { padding:22px 16px; } .card { padding:18px; } }
+  </style>
+</head>
+<body>
+  <header><div class="wrap">
+    <div class="brand">♫ Harmonia Music</div>
+    <h1>Acompanhamento do projeto</h1>
+    <p class="intro">Resumo e histórico de desenvolvimento. Os dados vêm do arquivo <code>PROGRESSO.md</code>.</p>
+  </div></header>
+  <main class="wrap">
+    <p id="status" class="muted" role="status" aria-live="polite">Carregando o registro de progresso…</p>
+    <div id="dashboard" hidden>
+      <div class="grid">
+        <section class="card" aria-labelledby="progress-title">
+          <h2 id="progress-title">Progresso geral</h2>
+          <div class="metric" id="percent">—</div>
+          <div class="bar" role="progressbar" aria-label="Progresso geral" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="bar-fill"></span></div>
+          <p class="meta" id="milestones"></p>
+          <div class="detail"><strong>Onde paramos</strong><p id="stopped" class="muted"></p></div>
+          <div class="detail"><strong>Próximo passo</strong><p id="next-step" class="muted"></p></div>
+        </section>
+        <section class="card" aria-labelledby="entry-title">
+          <h2>Atualização mais recente</h2>
+          <h3 class="entry-title" id="entry-title"></h3>
+          <p class="meta" id="entry-date"></p>
+          <ul class="task-list" id="tasks"></ul>
+        </section>
+      </div>
+      <section class="card" style="margin-top:18px" aria-labelledby="history-title">
+        <h2 id="history-title">Histórico</h2>
+        <p class="muted">As atualizações anteriores permanecem no registro abaixo.</p>
+        <details><summary>Expandir histórico completo</summary><pre id="history"></pre></details>
+        <div class="actions"><button id="refresh" type="button">Atualizar dados</button><a class="source" href="../PROGRESSO.md">Abrir PROGRESSO.md</a></div>
+      </section>
+    </div>
+  </main>
+  <footer><div class="wrap">Painel de leitura do Harmonia Music · Fonte única: <code>PROGRESSO.md</code></div></footer>
+  <script>
+    const sourceUrl = new URL('../PROGRESSO.md', location.href);
+    const statusEl = document.querySelector('#status');
+    const dashboard = document.querySelector('#dashboard');
+    const clean = (value) => value.replace(/\*\*/g, '').replace(/`/g, '').trim();
+    function field(section, label) {
+      const marker = `**${label}:**`;
+      const line = section.split('\n').find((item) => item.includes(marker));
+      return line ? clean(line.slice(line.indexOf(marker) + marker.length)) : 'Não informado nesta entrada.';
+    }
+    function tasks(section) {
+      const list = document.querySelector('#tasks');
+      list.replaceChildren();
+      const items = section.split('\n').filter((line) => /^\s*- \[[ xX]\]/.test(line));
+      for (const item of items) {
+        const done = /^\s*- \[[xX]\]/.test(item);
+        const li = document.createElement('li');
+        li.className = done ? 'done' : 'pending';
+        li.textContent = clean(item.replace(/^\s*- \[[ xX]\]\s*/, ''));
+        list.append(li);
+      }
+      if (!items.length) { const li=document.createElement('li'); li.textContent='Sem itens de checklist nesta atualização.'; li.className='pending'; list.append(li); }
+    }
+    async function loadProgress() {
+      statusEl.textContent = 'Carregando o registro de progresso…';
+      statusEl.classList.remove('error');
+      try {
+        const response = await fetch(sourceUrl, { cache:'no-store' });
+        if (!response.ok) throw new Error(`HTTP ${response.status} ao ler PROGRESSO.md.`);
+        const markdown = await response.text();
+        const headings = [...markdown.matchAll(/^##\s+(\d{2}\/\d{2}\/\d{4}[^\n]*?)\s+—\s+([^\n]+)$/gm)];
+        const latest = headings.at(-1);
+        if (!latest) throw new Error('Não encontrei uma atualização datada.');
+        const section = markdown.slice(latest.index).trim();
+        const progress = section.match(/(\d+(?:[.,]\d+)?)\s*%/);
+        if (!progress) throw new Error('A atualização mais recente não informa o percentual.');
+        const value = Math.max(0, Math.min(100, Number(progress[1].replace(',', '.'))));
+        const stages = section.match(/(\d+)\s+de\s+8\s+(?:marcos|etapas)/i);
+        document.querySelector('#percent').textContent = `${value}%`;
+        document.querySelector('#bar-fill').style.width = `${value}%`;
+        document.querySelector('[role="progressbar"]').setAttribute('aria-valuenow', String(value));
+        document.querySelector('#milestones').textContent = stages ? `${stages[1]} de 8 etapas principais confirmadas · pesos iguais` : 'Percentual conforme registrado na última atualização.';
+        document.querySelector('#entry-title').textContent = clean(latest[2]);
+        document.querySelector('#entry-date').textContent = clean(latest[1]);
+        document.querySelector('#stopped').textContent = field(section, 'Ponto de parada');
+        document.querySelector('#next-step').textContent = field(section, 'Próximo passo exato');
+        tasks(section);
+        document.querySelector('#history').textContent = markdown;
+        dashboard.hidden = false;
+        statusEl.textContent = `Registro carregado de ${sourceUrl.pathname}`;
+      } catch (error) {
+        statusEl.textContent = `Não foi possível carregar PROGRESSO.md. ${error.message} Abra pelo Live Server ou GitHub Pages.`;
+        statusEl.classList.add('error');
+        dashboard.hidden = true;
+      }
+    }
+    document.querySelector('#refresh').addEventListener('click', loadProgress);
+    loadProgress();
+  </script>
+</body>
+</html>

@@ -299,3 +299,92 @@ A revisão visual segue em andamento. O progresso geral continua em 62,5% (5 de 
 - [x] Rotina de início, pausa e encerramento registrada no `AGENTS.md` da cópia de trabalho na nuvem. A mudança é de documentação. Nesta sessão foram conferidos os registros do projeto, sem novos testes funcionais ou visuais da loja.
 - [ ] Sincronização do painel pendente. A cópia inspecionada menciona o painel no ChatGPT e não contém uma integração verificável. A proposta de leitura direta deste arquivo está no `AGENTS.md`.
 - [ ] **Retomada** — Abrir `sobre.html` e `contato.html` no Live Server em 320 px e conferir o recorte dos fundos e a leitura dos títulos. Depois, verificar os fundos no GitHub Pages e concluir uma compra demonstrativa com dois produtos diferentes até a confirmação.
+
+## 05/12/2026 às 12:43 (horário de Brasília) — Revisão em 320 px e compra com dois produtos
+
+- [x] No Live Server da nuvem, cópia da `main` em `5b90475`, Chromium em 320 × 746 px. Sobre e Fale Conosco carregaram suas fotos. As capturas mostram títulos legíveis e fundo até as bordas, com largura do documento de 320 px. Em Fale Conosco, o cartão cobre o microfone no recorte mobile, deixando as luzes visíveis.
+- [x] Compra simulada com dados fictícios e Pix. O carrinho, o checkout e a confirmação exibiram 2 Pianos Verticais a R$ 24.990,00 e 1 Piano Digital a R$ 7.990,00, total de R$ 57.970,00. Ao voltar à loja e abrir o carrinho, o contador marcou zero e o total foi R$ 0,00.
+- [ ] Conferir visualmente as duas páginas publicadas em 320 px. As tentativas de acesso ao GitHub Pages foram bloqueadas pelo proxy da nuvem antes de carregar as páginas. O teste local usou a revisão do GitHub; a cópia do VS Code do usuário não foi inspecionada.
+
+Progresso confirmado de 62,5% (5 de 8 marcos). A revisão geral aguarda a verificação dos fundos no site publicado.
+
+## 05/12/2026 às 13:32 (horário de Brasília) — Conferência do usuário no GitHub Pages
+
+O usuário informou que Sobre carregou e que a falha ficou restrita a Fale Conosco. A página e o WebP estão na main. A causa permanece em investigação. Próximo passo: conferir se o formulário e a URL direta de img/fundocontato.webp abrem no dispositivo do usuário. Progresso confirmado de 62,5% (5 de 8).
+
+## 05/12/2026 às 13:35 (horário de Brasília) — Revisão geral concluída
+
+**Progresso confirmado de 75% (6 de 8 etapas com pesos iguais).** A revisão geral se soma às cinco etapas já validadas. Os dois critérios combinados para este marco foram atendidos.
+
+- [x] Fundos em 320 px. O usuário confirmou Sobre no GitHub Pages. Em Fale Conosco, abriu primeiro o WebP e depois a página publicada em 320 × 700 px. Na captura da página, as luzes da foto aparecem nas laterais do formulário e abaixo dele. O título está legível e o fundo alcança as duas bordas. O cartão cobre o microfone nesse recorte. A verificação resolveu a dúvida sobre o carregamento sem edição de CSS.
+- [x] Compra simulada no Live Server da nuvem, conforme o registro das 12:43. Duas unidades de Piano Vertical e uma de Piano Digital totalizaram R$ 57.970,00 até a confirmação. O carrinho ficou vazio após o pedido.
+- [ ] Próximo passo da preparação do repositório: comparar as alterações da cópia do VS Code com a versão da `main` usada nos testes. Depois, prosseguir com a preparação para o portfólio.
+- [ ] Sincronização do painel pendente. Esta atualização documental está na cópia de trabalho na nuvem.
+
+## 05/12/2026 às 21:07 (horário de Brasília) — Nova tarefa para o catálogo
+
+O usuário pediu para lembrarmos de adicionar mais produtos à loja depois de concluir a apresentação do projeto. Tarefa pendente para uma sessão futura. Nenhum produto foi adicionado nesta atualização. Retomar após finalizar as capturas do README e a apresentação do portfólio.
+
+## 05/12/2026 às 21:15 (horário de Brasília) — Pausa após iniciar as capturas do README
+
+**Progresso geral confirmado: 75% (6 de 8 marcos principais, com pesos iguais).** Nenhum marco adicional foi contado nesta sessão.
+
+- [x] O ajuste do rodapé de Fale Conosco foi enviado para `vnn-coder/harmonia-music`. A captura do GitHub Pages mostra o rodapé preto translúcido com transição suave.
+- [x] O usuário publicou a atualização do README, conferiu a prévia renderizada e ajustou a descrição curta do repositório. A página do repositório mostra o commit “Melhora na apresentação do projeto README”, o link do GitHub Pages e a implantação Pages concluída.
+- [x] O usuário informou que já tem as capturas de tela e criou a pasta para organizá-las. A imagem anterior mostrou uma pasta chamada `docscapturas` fora do projeto. Foi orientado a usar `docs/capturas` dentro do repositório. Ainda não há confirmação visual de que as capturas estão no caminho correto, foram inseridas no README ou publicadas.
+- [ ] Na retomada, confirmar que as capturas Home e Produtos estão em `docs/capturas`, adicionar a seção “Prévia do site” ao README e conferir as imagens na prévia Markdown. Depois, publicar e verificar a página do repositório.
+- [ ] Após concluir a apresentação do portfólio, lembrar de adicionar mais produtos ao catálogo, conforme pedido do usuário.
+- [ ] A sincronização do painel interativo permanece pendente. O registro atualizado está nesta cópia de trabalho na nuvem.
+
+**Ponto de parada:** o usuário vai jantar. O README e a descrição do repositório estão publicados, e as capturas estão prontas, mas ainda falta confirmar a organização e inclusão delas no README.
+
+**Próximo passo exato:** abrir o Explorador do VS Code e conferir se a pasta `docs/capturas` está dentro do projeto. Colocar nela `home-desktop.png` e `produtos-desktop.png`, então inserir as imagens no README e verificar a prévia.
+
+## 06/12/2026 às 00:21 (horário de Brasília) — Catálogo ampliado e imagens dos produtos
+
+**Progresso geral: 75% (6 de 8 marcos principais validados).** A inclusão dos produtos e o ajuste das imagens são uma ampliação do catálogo em andamento; não alteram a contagem dos marcos principais. A tarefa de apresentação no README e no portfólio havia sido confirmada pelo usuário, mas não foi revalidada nesta sessão.
+
+- [x] O usuário mostrou a página Produtos no Live Server em desktop. O vídeo mostra os cards dos instrumentos e equipamentos renderizados junto aos três pianos originais.
+- [x] Foram convertidos para WebP os três arquivos enviados como AVIF: guitarra, microfone com fio e amplificador. Os arquivos convertidos foram entregues ao usuário, que confirmou que já estavam no VS Code.
+- [x] Foram preparados na conversa imagens com fundo branco para o microfone condensador e para a guitarra vertical. Depois, o usuário enviou o arquivo do baixo e foi preparada uma versão vertical em fundo branco.
+- [ ] O usuário ainda precisa salvar a imagem vertical do baixo na pasta `img` e atualizar o `src` correspondente. Também falta confirmar que as imagens finais da guitarra e do microfone foram colocadas no projeto.
+- [ ] O vídeo de desktop mostra a guitarra cortada e o baixo deitado no card. Foi orientado usar `object-fit: contain` nas imagens dos novos cards. A alteração de CSS e o resultado após o ajuste ainda não foram confirmados.
+- [ ] Conferir os cards e os recortes em 320 px e no GitHub Pages. A captura enviada só mostra a página local em desktop; nenhum teste de carrinho para os novos itens foi demonstrado.
+- [ ] O usuário pediu uma mensagem de commit; foi sugerida `Adiciona produtos e padroniza imagens do catálogo`. Não há confirmação de que commit ou push tenham sido executados.
+- [ ] A sincronização do painel interativo continua pendente; a entrada foi registrada nesta cópia de trabalho na nuvem.
+
+**Ponto de parada:** a imagem do baixo foi gerada em retrato com fundo branco e exibida na conversa. O arquivo ainda precisa ser salvo pelo usuário no projeto. As imagens novas no catálogo precisam de ajuste para aparecer inteiras.
+
+**Próximo passo exato:** salvar a imagem vertical do baixo como `img/baixopdt.png` e corrigir o caminho do card; ajustar o encaixe das imagens dos novos cards com `object-fit: contain`; então conferir a página Produtos em 320 px e no desktop no Live Server.
+
+## 06/12/2026 às 01:24 (horário de Brasília) — Painel e comandos do VS Code para revisar
+
+**Progresso geral: 75% (6 de 8 marcos principais).** Esta sessão não confirmou um novo marco; o percentual permanece igual.
+
+- [x] O vídeo enviado (`v14044g50000dc8ui3vog65qp6ddacfg.mp4`, 68 segundos) foi revisto. Ele apresenta recursos do VS Code, incluindo a Paleta de Comandos com `Format Document`, `Toggle Word Wrap`, `Change Theme` e `Git: Commit`, além de edição de várias ocorrências, extensões como GitLens, Error Lens, Remote SSH, Python e Jupyter.
+- [ ] Na retomada, revisar esses recursos com o usuário e decidir quais são úteis no fluxo HTML/CSS/JavaScript do Harmonia Music. Não executar `python pipeline.py`: esse comando aparece como demonstração de outro projeto e sua aplicabilidade à loja não foi confirmada.
+- [x] Foi preparado nesta cópia de trabalho um painel somente de leitura em `docs/acompanhamento.html`, ligado ao `PROGRESSO.md`, com um link no rodapé de `index.html`.
+- [ ] O painel ainda não foi aberto nem verificado no navegador. A página e o link estão na cópia de trabalho da nuvem, branch `work`; a cópia local do usuário mostrou `working tree clean` e `Everything up-to-date` antes desta alteração. Portanto, o painel ainda não foi transferido para a cópia local nem publicado no GitHub Pages.
+- [x] `git diff --check` não apontou problemas de whitespace nesta cópia de trabalho. Nenhum teste funcional ou visual do painel foi executado.
+- [ ] A sincronização do painel interativo do ChatGPT continua pendente; não havia ChatGPT Space acessível nas consultas anteriores.
+
+**Ponto de parada:** o vídeo foi resumido neste registro para consulta futura. O painel existe somente na cópia de trabalho da nuvem; a cópia local e a versão publicada ainda não o incluem.
+
+**Próximo passo exato:** ao retomar, abrir a Paleta de Comandos do VS Code (`Ctrl+Shift+P`) e revisar com o usuário `Format Document`, `Toggle Word Wrap`, `Change Theme` e `Git: Commit`, decidindo quais experimentar no projeto. Depois, copiar `docs/acompanhamento.html` e o link do rodapé para a cópia local, conferir o painel no Live Server e só então orientar a publicação autorizada.
+
+## 06/12/2026 às 10:08 (horário de Brasília) — Revisão dos recursos do vídeo
+
+**Progresso geral: 75% (6 de 8 marcos principais).** A revisão dos comandos é uma melhoria de fluxo de trabalho e não altera os marcos.
+
+- [x] Revisados os comandos da Paleta de Comandos vistos no vídeo. `Format Document` é útil para formatar HTML, CSS ou JavaScript abertos; `Toggle Word Wrap` muda apenas a visualização das linhas; `Change Theme` altera a aparência do editor; `Git: Commit` cria um commit, então é preciso conferir os arquivos preparados e respeitar a autorização antes de usá-lo.
+- [x] A renomeação de símbolos (F2 em linguagens suportadas) e edição de ocorrências foram identificadas como úteis com revisão das referências alteradas.
+- [ ] GitLens e Error Lens podem ser avaliadas como extensões opcionais. Python e Jupyter não são necessários para o projeto atual; Remote SSH só seria útil se o fluxo passasse a usar um servidor remoto.
+- [x] Confirmado na lista de arquivos desta cópia que não há arquivos `.py`. O comando `python pipeline.py` pertence à demonstração do vídeo e não deve ser usado no Harmonia Music.
+- [ ] A revisão foi conceitual; nenhum comando foi executado no VS Code local do usuário. O inventário da área de trabalho remota não tinha VS Code aberto, e esta cópia de trabalho não é a máquina local mostrada nas capturas.
+- [ ] O painel `docs/acompanhamento.html` e o link no rodapé de `index.html` continuam apenas nesta cópia de trabalho, branch `work`; falta transferir para a cópia local, abrir no Live Server, revisar e publicar com autorização.
+
+**Testes:** nenhum teste funcional do site foi realizado. `git diff --check` não apontou erros de whitespace nesta cópia de trabalho.
+
+**Ponto de parada:** os recursos do vídeo foram classificados para consulta. As recomendações para o projeto são formatação, quebra visual de linhas e renomeação cuidadosa; o painel ainda não foi testado ou publicado.
+
+**Próximo passo exato:** na próxima sessão com a cópia local aberta, demonstrar `Ctrl+Shift+P` → `Format Document` em um arquivo HTML/CSS/JS e conferir o diff antes de salvar; depois, testar `Toggle Word Wrap`. Só instalar extensões após avaliar necessidade e só usar `Git: Commit` depois de revisar o stage e receber autorização.
