@@ -32,4 +32,4 @@ HTML, CSS e JavaScript.
 1. Clone ou baixe este repositório.
 2. Abra a pasta no Visual Studio Code.
 3. Inicie `index.html` com a extensão Live Server.
-4. Acesse **Produtos** para experimentar o catálogo e a compra simulada.
+4. Acesse **Produtos** para experimentar o catálogo e a compra simulada.V
