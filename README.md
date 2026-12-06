@@ -4,6 +4,16 @@ Loja demonstrativa de instrumentos musicais feita com HTML, CSS e JavaScript.
 
 **[Abrir a loja](https://vnn-coder.github.io/harmonia-music/)** · **[Ver o repositório](https://github.com/vnn-coder/harmonia-music)**
 
+## Prévia do site
+
+### Página inicial
+
+![Página inicial da Harmonia Music](docs/capturas/home-desktop.png)
+
+### Catálogo de produtos
+
+![Catálogo de instrumentos](docs/capturas/produtos-desktop.png)
+
 ## O que você pode fazer
 
 - Explorar e buscar instrumentos no catálogo.

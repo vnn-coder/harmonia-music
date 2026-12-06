@@ -523,6 +523,12 @@ body {
     transform: translateY(-5px);
 }
 
+section.produtos > .produto-card:nth-child(n + 4) .produto-img {
+    object-fit: contain;
+    background-color: #fff;
+    padding: 10px;
+}
+
 .produtos {
     display: flex;
     flex-wrap: wrap;
