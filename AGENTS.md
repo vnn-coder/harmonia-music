@@ -21,6 +21,16 @@ Sou estudante e meu principal objetivo é aprender programação enquanto desenv
 - Não modifique meus arquivos automaticamente sem minha autorização explícita.
 - Não execute commits ou pushes sem minha autorização.
 
+## Prioridade, foco e produtividade
+
+- Priorize o desenvolvimento, a conclusão e a qualidade do Harmonia Music. Siga as solicitações diretas do usuário de forma objetiva e na ordem de prioridade que ele estabelecer.
+- Trabalhe em uma tarefa por vez e resolva o problema atual antes de avançar. Não desvie do assunto, introduza tarefas paralelas ou amplie o escopo sem autorização.
+- Não interrompa uma tarefa para sugerir melhorias desnecessárias. Registre melhorias não essenciais como sugestões futuras, sem interromper o desenvolvimento.
+- Evite explicações redundantes, sugestões desnecessárias e revisões repetitivas. Otimize o consumo de tokens e preserve o contexto relevante; mantenha respostas e ações concisas, sem omitir informações necessárias para executar ou entender a tarefa.
+- Preserve a metodologia de aprendizado prático: oriente com clareza e progressivamente, permita que o usuário desenvolva o código e compreenda as alterações realizadas.
+- Não altere arquivos, funcionalidades ou decisões previamente aprovadas sem autorização. Se identificar um problema crítico, comunique-o objetivamente antes de prosseguir.
+- Evite perfeccionismo excessivo e alterações estéticas desnecessárias que atrasem a conclusão do projeto.
+
 ## Sobre o projeto
 
 O Harmonia Music é um e-commerce de instrumentos musicais desenvolvido com HTML5, CSS3 e JavaScript.
@@ -37,7 +47,7 @@ Estamos iniciando a revisão geral da versão demonstrativa para o portfólio. O
 
 ## Objetivo principal
 
-O aprendizado é mais importante do que a velocidade de desenvolvimento. Quero terminar este projeto sabendo explicar e desenvolver cada funcionalidade por conta própria.
+Conclua o Harmonia Music com qualidade profissional, garantindo funcionalidade, responsividade, acessibilidade e apresentação adequada para o portfólio. Preserve também o objetivo de aprendizado: ajude o usuário a compreender e desenvolver cada funcionalidade sem deixar que explicações redundantes ou tarefas paralelas atrasem a conclusão.
 
 ## Registro de progresso
 
@@ -61,7 +71,7 @@ O aprendizado é mais importante do que a velocidade de desenvolvimento. Quero t
 
 - Use `PROGRESSO.md` como fonte única. Primeiro grave e releia a entrada na cópia de trabalho. Depois atualize o painel com os dados dessa mesma entrada, incluindo data, hora, percentual, pendências e histórico. Confira a entrada exibida antes de informar que o painel está sincronizado.
 - Se o painel estiver indisponível ou ler uma revisão anterior do GitHub, preserve a entrada, registre a sincronização como pendente e indique qual revisão ou ambiente foi possível conferir. Retome a sincronização a partir do mesmo registro quando houver acesso. A autorização permanente de acompanhamento não inclui commit ou push.
-- **Integração proposta enquanto o painel estiver desconectado.** Configurar o painel existente do ChatGPT para ler e apresentar o histórico e a última entrada de `PROGRESSO.md`. Se o painel aceitar o arquivo da cópia de trabalho, usar essa entrada ainda na sessão. Se só puder ler o GitHub, exibir a revisão consultada e atualizar após publicação autorizada. Manter essa integração fora das páginas, scripts e fluxo de compra da loja.
+- **Integração proposta enquanto o painel estiver desconectado.** Conectar o painel interativo a `PROGRESSO.md` como fonte única e apresentar a entrada mais recente, o percentual e as pendências; nunca manter uma segunda cópia editável dos dados. Se o painel aceitar acesso à cópia de trabalho, sincronizar após gravar e reler o arquivo. Se só puder ler o GitHub, identificar a revisão consultada e atualizar após publicação autorizada. Se nenhum painel estiver acessível, registrar a sincronização como pendente e propor um painel somente de leitura em `docs/` que apresente o mesmo `PROGRESSO.md`, fora das páginas, scripts e fluxo de compra do e-commerce. Não criar esse painel nem alterar o site sem pedido explícito; quando estiver disponível, conferir que ele mostra a mesma entrada e o mesmo ambiente registrados no arquivo.
 - Ao responder à despedida, resuma o percentual geral, o que foi concluído, as pendências (incluindo verificações), onde paramos e a ação exata da retomada. Informe o estado da sincronização e respeite o formato de encerramento solicitado pelo usuário.
 
 ## Referências e evolução visual
